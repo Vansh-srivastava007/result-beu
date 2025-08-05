@@ -1,0 +1,339 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f5f5f5;
+    min-height: 100vh;
+    line-height: 1.4;
+}
+
+.page-container {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* University Header */
+.university-header {
+    background-color: #f5f5f5;
+    color: #333;
+    padding: 15px;
+    border-bottom: 1px solid #ddd;
+}
+
+.header-content {
+    display: flex;
+    align-items: center;
+    max-width: 1200px;
+    margin: 0 auto;
+    gap: 15px;
+}
+
+.university-logo {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+}
+
+.university-info h1 {
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 2px;
+    color: #1565C0;
+}
+
+.university-info p {
+    font-size: 13px;
+    color: #666;
+    margin: 0;
+}
+
+/* Main Content */
+.main-content {
+    flex: 1;
+    padding: 20px;
+    max-width: 600px;
+    margin: 0 auto;
+    width: 100%;
+}
+
+.results-card {
+    background: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    margin-bottom: 20px;
+}
+
+.card-header {
+    background-color: #e8e8e8;
+    padding: 15px 20px;
+    border-bottom: 1px solid #ddd;
+}
+
+.card-header h2 {
+    font-size: 16px;
+    font-weight: bold;
+    color: #333;
+    margin: 0;
+}
+
+.card-body {
+    padding: 20px;
+}
+
+.form-section {
+    margin-bottom: 20px;
+}
+
+.form-section label {
+    display: block;
+    font-size: 14px;
+    font-weight: bold;
+    color: #333;
+    margin-bottom: 10px;
+}
+
+.input-row {
+    display: flex;
+    gap: 10px;
+    align-items: stretch;
+}
+
+.input-row input {
+    flex: 1;
+    padding: 8px 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.input-row input:focus {
+    outline: none;
+    border-color: #1565C0;
+}
+
+.show-result-btn {
+    background-color: #1565C0;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 4px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.show-result-btn:hover {
+    background-color: #0d47a1;
+}
+
+.info-message {
+    background-color: #e3f2fd;
+    color: #1565C0;
+    padding: 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    text-align: center;
+}
+
+.error-message {
+    background-color: #ffebee;
+    color: #c62828;
+    padding: 12px;
+    border-radius: 4px;
+    font-size: 13px;
+    text-align: center;
+    margin-top: 15px;
+}
+
+/* Error details section - matches government portal */
+.error-details {
+    background-color: white;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+.error-header {
+    color: #c62828;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 10px;
+}
+
+.error-reasons {
+    margin: 0;
+    padding-left: 20px;
+    color: #333;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+.error-reasons li {
+    margin-bottom: 8px;
+}
+
+/* Disclaimer section - matches government portal */
+.disclaimer-section {
+    background-color: white;
+    margin-top: 15px;
+    padding: 15px;
+    border-radius: 4px;
+    border: 1px solid #ddd;
+}
+
+.disclaimer-header {
+    color: #c62828;
+    font-weight: bold;
+    font-size: 14px;
+    margin-bottom: 8px;
+}
+
+.disclaimer-text {
+    color: #333;
+    font-size: 13px;
+    line-height: 1.5;
+}
+
+/* Footer */
+.footer {
+    background-color: #e8e8e8;
+    text-align: center;
+    padding: 15px;
+    margin-top: auto;
+    border-top: 1px solid #ddd;
+}
+
+.footer p {
+    font-size: 11px;
+    color: #666;
+    margin: 0;
+}
+
+/* Mobile responsiveness */
+@media (max-width: 600px) {
+    .university-header {
+        padding: 12px;
+    }
+    
+    .header-content {
+        gap: 12px;
+    }
+    
+    .university-logo {
+        width: 50px;
+        height: 50px;
+    }
+    
+    .university-info h1 {
+        font-size: 16px;
+    }
+    
+    .university-info p {
+        font-size: 12px;
+    }
+    
+    .main-content {
+        padding: 15px;
+    }
+    
+    .card-header {
+        padding: 12px 15px;
+    }
+    
+    .card-header h2 {
+        font-size: 14px;
+    }
+    
+    .card-body {
+        padding: 15px;
+    }
+    
+    .input-row {
+        flex-direction: column;
+        gap: 8px;
+    }
+    
+    .show-result-btn {
+        width: 100%;
+        padding: 10px;
+    }
+}
+
+/* Result page specific styles */
+.loading-message {
+    text-align: center;
+    font-size: 18px;
+    color: #1565C0;
+    margin: 20px 0;
+    font-weight: bold;
+}
+
+.video-container {
+    text-align: center;
+    padding: 20px 0;
+}
+
+.video-container iframe {
+    width: 100%;
+    max-width: 560px;
+    height: 315px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+}
+
+@media (max-width: 600px) {
+    .loading-message {
+        font-size: 16px;
+        margin: 15px 0;
+    }
+    
+    .video-container iframe {
+        height: 250px;
+        margin: 0 10px;
+    }
+}
+
+/* Result page specific styles */
+.result-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: white;
+    border-radius: 15px;
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.loading-message {
+    text-align: center;
+    font-size: 18px;
+    color: #1565C0;
+    margin: 30px 0;
+    font-weight: 600;
+}
+
+.video-container {
+    padding: 20px;
+    text-align: center;
+}
+
+.video-container iframe {
+    width: 100%;
+    max-width: 560px;
+    height: 315px;
+    border-radius: 10px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+@media (max-width: 600px) {
+    .video-container iframe {
+        height: 250px;
+    }
+}

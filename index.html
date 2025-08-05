@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Results for B.Tech. 1st Semester Examination, 2025 - Bihar Engineering University</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="page-container">
+        <!-- University Header -->
+        <div class="university-header">
+            <div class="header-content">
+                <img src="./attached_assets/image_1754413498226.png" alt="Bihar Engineering University Logo" class="university-logo">
+                <div class="university-info">
+                    <h1>Bihar Engineering University, Patna</h1>
+                    <p>Government of Bihar</p>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Main Content -->
+        <div class="main-content">
+            <div class="results-card">
+                <div class="card-header">
+                    <h2>Results for B.Tech. 1<sup>st</sup> Semester Examination, 2025</h2>
+                </div>
+                
+                <div class="card-body">
+                    <div class="form-section">
+                        <label for="registration">Enter your Registration Number:</label>
+                        <div class="input-row">
+                            <input 
+                                type="text" 
+                                id="registration" 
+                                placeholder="Enter Registration Number"
+                                maxlength="11"
+                            >
+                            <button id="showResult" class="show-result-btn">Show Result</button>
+                        </div>
+                    </div>
+                    
+                    <!-- Error details section - shown by default to match government portal -->
+                    <div class="error-details">
+                        <div class="error-header">
+                            The results for a Registration Number cannot be found because of any of the following reasons:
+                        </div>
+                        <ul class="error-reasons">
+                            <li>You may have entered a Wrong Registration Number.</li>
+                            <li>Your Registration Number does not belong to B.Tech.</li>
+                            <li>Your College may not have sent the Internal/Practical Assessment marks to the University. Please contact your college in this case.</li>
+                            <li>Your Result is on HOLD due some reasons.</li>
+                            <li>In case of any typological error or discrepancy, the student is required to report at their respective college for necessary intimation to the University.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Disclaimer section - shown by default to match government portal -->
+                    <div class="disclaimer-section">
+                        <div class="disclaimer-header">Disclaimer:</div>
+                        <div class="disclaimer-text">
+                            The results published are provisional and subject to change after post publication scrutiny by University. The university shall not be held responsible for any inadvertent error that may have crept into the results being displayed.
+                        </div>
+                    </div>
+                    
+                    <div id="errorMessage" class="error-message" style="display: none;">
+                        Invalid Registration Number.
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Footer -->
+        <div class="footer">
+            <p>Copyright © 2025 onwards - All rights reserved - Bihar Engineering University, Patna</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
